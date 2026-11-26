@@ -235,39 +235,48 @@ interchange := (al,al2,be,be2) ~>
 unitality, and interchange are *typechecked equations*, verified
 definitionally by normalization.
 
-### Effects: the `Effects` algebra
+### Effects: capabilities as algebras
 
-Effects are one algebra instance on the mode axis, not a separate
-system:
+Each effect operation is its own `new Algebra` — a capability, not a
+row inside a wrapper type:
 
 ```hnl
-printLn : (Str ~> Str) @ [Effects({ puts: Str ~> Unit })]
-readFile : (Str ~> Str) @ [Effects({ fs: Path ~> Str })]
-greet   : Str @ [Effects({ puts: Str ~> Unit })] := perform(puts, "hi")
+FsRead   := new Algebra { op : Path ~> Str }
+ReadFile := new Algebra { op : Path ~> Str, requires : [FsRead] }
+PutStr   := new Algebra { op : Str ~> Unit }
+Cost     := new Algebra { compose: (+), unit: 0, order: (<=) }
 
-f : (Str ~> Str) @ [Effects({ puts: Str ~> Unit })]
-g : (Str ~> Str) @ [Effects({ fs: Path ~> Str })]
-h := g >>> f
--- h : (Str ~> Str) @ [Effects({ puts: Str ~> Unit, fs: Path ~> Str })]
-
-puts_handler : Str ~> Unit := s ~> print(s)
-handled : (Str ~> Str) @ [] :=
-  handle printLn with { puts: puts_handler }
+cat : Path ~> Str @ [ReadFile, PutStr, Cost(3)] :=
+  path ~>
+    content := ReadFile(path)   -- sugar for perform(ReadFile, path)
+    PutStr(content)
+    content
 ```
 
-`perform(op, arg)` checks `arg` against the op's declared domain,
-extends the ambient mode `μ` with the op's type, and returns the
-codomain; `handle` is a modality `μ → μ'` whose residual row is
-`(S ∖ S_h) ∪ { op ↦ ret }`: covered ops take their handler's return
-type, uncovered ops survive. Every row entry is an operation type
-`name : A ~> B`, one shape whether the op was declared or performed.
-Row union, unit, and subsumption are the `Effects` algebra's
-`compose`/`unit`/`order`, so `>>>` *computes* the mode exactly like
-`Cost(2) >>> Cost(5)` computes a grade. Handlers are ordinary records
-of arrows and compose like any value; a deep handler is an ordinary
-function wrapping `handle`. When an op name is declared in scope,
-`puts("hi")` is sugar for `perform(puts, "hi")`: ops carry arrow types
-and applications elaborate to `perform`.
+`op` is the operation signature `A ~> B`; `perform(op, arg)` checks
+`arg` against the domain and returns the codomain. `requires` declares
+implication between algebras: elaborating `@ [ReadFile]` closes the
+mode under its requirements, so the ambient mode above is really
+`[ReadFile, FsRead, PutStr, Cost(3)]` — `FsRead` was never written.
+Effect algebras need no `compose`/`order` of their own: composition is
+set union (`g >>> f` unions the mode sets) and subsumption is set
+inclusion plus per-head `order` on payloads, so `Cost(5)` fails
+`Cost(3)` exactly like any other grade.
+
+`handle` is a modality `μ → μ'`: coverage requires the handled heads
+to be in `μ`, and the residual is
+`(μ ∖ H) ∪ { op ↦ ret } ∪ μ_handler` — handled ops stay, re-keyed to
+their return type so deep handlers and outer handlers can still see
+them; the handler's own performed effects join `μ'`. A `ReadFile`
+handler that performs `FsRead` leaves `FsRead` in the residual, which
+is how effects interact: `handle` is an algebra morphism from the
+free theory in `μ` to the residual theory `μ'`.
+
+Handlers are ordinary records of arrows and compose like any value;
+a deep handler is an ordinary function wrapping `handle`. When an op
+head is declared in scope, `ReadFile(path)` is sugar for
+`perform(ReadFile, path)`: the head's `op` field supplies the arrow
+type and applications elaborate to `perform`.
 
 ### Instances and evidence
 
