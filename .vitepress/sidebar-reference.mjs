@@ -1,22 +1,5 @@
 export default [
   {
-    "text": "host-tensor",
-    "collapsed": false,
-    "items": [
-      {
-        "text": "Tensor",
-        "collapsed": false,
-        "link": "/handl/reference/host-tensor/host-tensor",
-        "items": [
-          {
-            "text": "Tensor",
-            "link": "/handl/reference/host-tensor/host-tensor-tensor"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "text": "kernel",
     "collapsed": false,
     "items": [
@@ -28,6 +11,40 @@ export default [
           {
             "text": "Prim",
             "link": "/handl/reference/kernel/lib-prim-prim"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-archive",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Archive",
+        "collapsed": false,
+        "link": "/handl/reference/lib-archive/lib-archive",
+        "items": [
+          {
+            "text": "Archive",
+            "link": "/handl/reference/lib-archive/lib-archive-archive"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-arrow-iter",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Arrow Iter",
+        "collapsed": false,
+        "link": "/handl/reference/lib-arrow-iter/lib-arrow-iter",
+        "items": [
+          {
+            "text": "Arrow Iter",
+            "link": "/handl/reference/lib-arrow-iter/lib-arrow-iter-arrow-iter"
           }
         ]
       }
@@ -49,6 +66,23 @@ export default [
           {
             "text": "Index Flat",
             "link": "/handl/reference/lib-base64/lib-base64-index_flat"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-bytes",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Bytes",
+        "collapsed": false,
+        "link": "/handl/reference/lib-bytes/lib-bytes",
+        "items": [
+          {
+            "text": "Bytes",
+            "link": "/handl/reference/lib-bytes/lib-bytes-bytes"
           }
         ]
       }
@@ -110,6 +144,40 @@ export default [
     ]
   },
   {
+    "text": "lib-cli-router",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Cli Router",
+        "collapsed": false,
+        "link": "/handl/reference/lib-cli-router/lib-cli-router",
+        "items": [
+          {
+            "text": "Cli Router",
+            "link": "/handl/reference/lib-cli-router/lib-cli-router-cli-router"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-cmp",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Cmp",
+        "collapsed": false,
+        "link": "/handl/reference/lib-cmp/lib-cmp",
+        "items": [
+          {
+            "text": "Cmp",
+            "link": "/handl/reference/lib-cmp/lib-cmp-cmp"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "lib-collections",
     "collapsed": false,
     "items": [
@@ -131,12 +199,24 @@ export default [
             "link": "/handl/reference/lib-collections/lib-collections-collections"
           },
           {
-            "text": "Hash Set",
-            "link": "/handl/reference/lib-collections/lib-collections-hash_set"
+            "text": "Deque",
+            "link": "/handl/reference/lib-collections/lib-collections-deque"
           },
           {
             "text": "List",
             "link": "/handl/reference/lib-collections/lib-collections-list"
+          },
+          {
+            "text": "Queue",
+            "link": "/handl/reference/lib-collections/lib-collections-queue"
+          },
+          {
+            "text": "Stack",
+            "link": "/handl/reference/lib-collections/lib-collections-stack"
+          },
+          {
+            "text": "Vec",
+            "link": "/handl/reference/lib-collections/lib-collections-vec"
           }
         ]
       }
@@ -154,10 +234,6 @@ export default [
           {
             "text": "Comb",
             "link": "/handl/reference/lib-comb/lib-comb-comb"
-          },
-          {
-            "text": "Combinators",
-            "link": "/handl/reference/lib-comb/lib-comb-combinators"
           }
         ]
       }
@@ -300,6 +376,27 @@ export default [
     ]
   },
   {
+    "text": "lib-datetime",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Datetime",
+        "collapsed": false,
+        "link": "/handl/reference/lib-datetime/lib-datetime",
+        "items": [
+          {
+            "text": "Helpers",
+            "link": "/handl/reference/lib-datetime/lib-datetime-helpers"
+          },
+          {
+            "text": "Datetime",
+            "link": "/handl/reference/lib-datetime/lib-datetime-datetime"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "lib-dedent",
     "collapsed": false,
     "items": [
@@ -328,6 +425,23 @@ export default [
           {
             "text": "Encoding",
             "link": "/handl/reference/lib-encoding/lib-encoding-encoding"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-error",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Error",
+        "collapsed": false,
+        "link": "/handl/reference/lib-error/lib-error",
+        "items": [
+          {
+            "text": "Error",
+            "link": "/handl/reference/lib-error/lib-error-error"
           }
         ]
       }
@@ -419,17 +533,17 @@ export default [
     ]
   },
   {
-    "text": "lib-grade",
+    "text": "lib-hello",
     "collapsed": false,
     "items": [
       {
-        "text": "Grade",
+        "text": "Hello",
         "collapsed": false,
-        "link": "/handl/reference/lib-grade/lib-grade",
+        "link": "/handl/reference/lib-hello/lib-hello",
         "items": [
           {
-            "text": "Grade",
-            "link": "/handl/reference/lib-grade/lib-grade-grade"
+            "text": "Hello",
+            "link": "/handl/reference/lib-hello/lib-hello-hello"
           }
         ]
       }
@@ -457,6 +571,57 @@ export default [
     ]
   },
   {
+    "text": "lib-http-middleware",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Http Middleware",
+        "collapsed": false,
+        "link": "/handl/reference/lib-http-middleware/lib-http-middleware",
+        "items": [
+          {
+            "text": "Http Middleware",
+            "link": "/handl/reference/lib-http-middleware/lib-http-middleware-http-middleware"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-http-openapi",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Http Openapi",
+        "collapsed": false,
+        "link": "/handl/reference/lib-http-openapi/lib-http-openapi",
+        "items": [
+          {
+            "text": "Http Openapi",
+            "link": "/handl/reference/lib-http-openapi/lib-http-openapi-http-openapi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-http-ratelimit",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Http Ratelimit",
+        "collapsed": false,
+        "link": "/handl/reference/lib-http-ratelimit/lib-http-ratelimit",
+        "items": [
+          {
+            "text": "Http Ratelimit",
+            "link": "/handl/reference/lib-http-ratelimit/lib-http-ratelimit-http-ratelimit"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "lib-http-rfc",
     "collapsed": false,
     "items": [
@@ -474,17 +639,34 @@ export default [
     ]
   },
   {
-    "text": "lib-http-route",
+    "text": "lib-http-router",
     "collapsed": false,
     "items": [
       {
-        "text": "Http Route",
+        "text": "Http Router",
         "collapsed": false,
-        "link": "/handl/reference/lib-http-route/lib-http-route",
+        "link": "/handl/reference/lib-http-router/lib-http-router",
         "items": [
           {
-            "text": "Http Route",
-            "link": "/handl/reference/lib-http-route/lib-http-route-http-route"
+            "text": "Http Router",
+            "link": "/handl/reference/lib-http-router/lib-http-router-http-router"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-http-static",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Http Static",
+        "collapsed": false,
+        "link": "/handl/reference/lib-http-static/lib-http-static",
+        "items": [
+          {
+            "text": "Http Static",
+            "link": "/handl/reference/lib-http-static/lib-http-static-http-static"
           }
         ]
       }
@@ -538,16 +720,8 @@ export default [
             "link": "/handl/reference/lib-ip/lib-ip-cidr"
           },
           {
-            "text": "Ip",
-            "link": "/handl/reference/lib-ip/lib-ip-ip"
-          },
-          {
-            "text": "Ip.cidr",
-            "link": "/handl/reference/lib-ip/lib-ip-ip.cidr"
-          },
-          {
-            "text": "Ip.socket",
-            "link": "/handl/reference/lib-ip/lib-ip-ip.socket"
+            "text": "Index Flat",
+            "link": "/handl/reference/lib-ip/lib-ip-index_flat"
           },
           {
             "text": "Ipv4",
@@ -621,6 +795,23 @@ export default [
     ]
   },
   {
+    "text": "lib-json-handl",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Json Handl",
+        "collapsed": false,
+        "link": "/handl/reference/lib-json-handl/lib-json-handl",
+        "items": [
+          {
+            "text": "Json",
+            "link": "/handl/reference/lib-json-handl/lib-json-handl-json"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "lib-json-js",
     "collapsed": false,
     "items": [
@@ -638,6 +829,23 @@ export default [
     ]
   },
   {
+    "text": "lib-kv",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Kv",
+        "collapsed": false,
+        "link": "/handl/reference/lib-kv/lib-kv",
+        "items": [
+          {
+            "text": "Kv",
+            "link": "/handl/reference/lib-kv/lib-kv-kv"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "lib-kv-hashmap",
     "collapsed": false,
     "items": [
@@ -649,6 +857,23 @@ export default [
           {
             "text": "Kv",
             "link": "/handl/reference/lib-kv-hashmap/lib-kv-hashmap-kv"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-kv-map",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Kv Map",
+        "collapsed": false,
+        "link": "/handl/reference/lib-kv-map/lib-kv-map",
+        "items": [
+          {
+            "text": "Kv Map",
+            "link": "/handl/reference/lib-kv-map/lib-kv-map-kv-map"
           }
         ]
       }
@@ -791,6 +1016,23 @@ export default [
     ]
   },
   {
+    "text": "lib-mood",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Mood",
+        "collapsed": false,
+        "link": "/handl/reference/lib-mood/lib-mood",
+        "items": [
+          {
+            "text": "Mood",
+            "link": "/handl/reference/lib-mood/lib-mood-mood"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "lib-mri",
     "collapsed": false,
     "items": [
@@ -808,6 +1050,23 @@ export default [
     ]
   },
   {
+    "text": "lib-msg-router",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Msg Router",
+        "collapsed": false,
+        "link": "/handl/reference/lib-msg-router/lib-msg-router",
+        "items": [
+          {
+            "text": "Msg Router",
+            "link": "/handl/reference/lib-msg-router/lib-msg-router-msg-router"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "lib-noise",
     "collapsed": false,
     "items": [
@@ -819,6 +1078,57 @@ export default [
           {
             "text": "Noise",
             "link": "/handl/reference/lib-noise/lib-noise-noise"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-noise-handl",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Noise Handl",
+        "collapsed": false,
+        "link": "/handl/reference/lib-noise-handl/lib-noise-handl",
+        "items": [
+          {
+            "text": "Noise Handl",
+            "link": "/handl/reference/lib-noise-handl/lib-noise-handl-noise-handl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-noise-stub",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Noise Stub",
+        "collapsed": false,
+        "link": "/handl/reference/lib-noise-stub/lib-noise-stub",
+        "items": [
+          {
+            "text": "Noise Stub",
+            "link": "/handl/reference/lib-noise-stub/lib-noise-stub-noise-stub"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-obj",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Obj",
+        "collapsed": false,
+        "link": "/handl/reference/lib-obj/lib-obj",
+        "items": [
+          {
+            "text": "Obj",
+            "link": "/handl/reference/lib-obj/lib-obj-obj"
           }
         ]
       }
@@ -1025,6 +1335,23 @@ export default [
     ]
   },
   {
+    "text": "lib-pred",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Pred",
+        "collapsed": false,
+        "link": "/handl/reference/lib-pred/lib-pred",
+        "items": [
+          {
+            "text": "Pred",
+            "link": "/handl/reference/lib-pred/lib-pred-pred"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "lib-query",
     "collapsed": false,
     "items": [
@@ -1070,6 +1397,44 @@ export default [
           {
             "text": "Entropy",
             "link": "/handl/reference/lib-rand-c/lib-rand-c-entropy"
+          },
+          {
+            "text": "Rand C",
+            "link": "/handl/reference/lib-rand-c/lib-rand-c-rand-c"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-rand-js",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Rand Js",
+        "collapsed": false,
+        "link": "/handl/reference/lib-rand-js/lib-rand-js",
+        "items": [
+          {
+            "text": "Rand Js",
+            "link": "/handl/reference/lib-rand-js/lib-rand-js-rand-js"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-rand-stub",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Rand Stub",
+        "collapsed": false,
+        "link": "/handl/reference/lib-rand-stub/lib-rand-stub",
+        "items": [
+          {
+            "text": "Rand Stub",
+            "link": "/handl/reference/lib-rand-stub/lib-rand-stub-rand-stub"
           }
         ]
       }
@@ -1093,6 +1458,27 @@ export default [
     ]
   },
   {
+    "text": "lib-route",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Route",
+        "collapsed": false,
+        "link": "/handl/reference/lib-route/lib-route",
+        "items": [
+          {
+            "text": "Route",
+            "link": "/handl/reference/lib-route/lib-route-route"
+          },
+          {
+            "text": "Test Fixtures",
+            "link": "/handl/reference/lib-route/lib-route-test_fixtures"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "lib-serialize",
     "collapsed": false,
     "items": [
@@ -1108,6 +1494,40 @@ export default [
           {
             "text": "Index Flat",
             "link": "/handl/reference/lib-serialize/lib-serialize-index_flat"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-serialize-toml-c",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Serialize Toml C",
+        "collapsed": false,
+        "link": "/handl/reference/lib-serialize-toml-c/lib-serialize-toml-c",
+        "items": [
+          {
+            "text": "Toml C",
+            "link": "/handl/reference/lib-serialize-toml-c/lib-serialize-toml-c-toml_c"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-serialize-yaml-c",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Serialize Yaml C",
+        "collapsed": false,
+        "link": "/handl/reference/lib-serialize-yaml-c/lib-serialize-yaml-c",
+        "items": [
+          {
+            "text": "Yaml C",
+            "link": "/handl/reference/lib-serialize-yaml-c/lib-serialize-yaml-c-yaml_c"
           }
         ]
       }
@@ -1310,6 +1730,10 @@ export default [
         "link": "/handl/reference/lib-tar/lib-tar",
         "items": [
           {
+            "text": "Index Flat",
+            "link": "/handl/reference/lib-tar/lib-tar-index_flat"
+          },
+          {
             "text": "Tar",
             "link": "/handl/reference/lib-tar/lib-tar-tar"
           }
@@ -1403,6 +1827,27 @@ export default [
     ]
   },
   {
+    "text": "lib-tensor-native",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Tensor Native",
+        "collapsed": false,
+        "link": "/handl/reference/lib-tensor-native/lib-tensor-native",
+        "items": [
+          {
+            "text": "Tensor",
+            "link": "/handl/reference/lib-tensor-native/lib-tensor-native-tensor"
+          },
+          {
+            "text": "Tensor Native",
+            "link": "/handl/reference/lib-tensor-native/lib-tensor-native-tensor-native"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "lib-test",
     "collapsed": false,
     "items": [
@@ -1411,26 +1856,6 @@ export default [
         "collapsed": false,
         "link": "/handl/reference/lib-test/lib-test",
         "items": [
-          {
-            "text": "Assert",
-            "link": "/handl/reference/lib-test/lib-test-assert"
-          },
-          {
-            "text": "Benchmark",
-            "link": "/handl/reference/lib-test/lib-test-benchmark"
-          },
-          {
-            "text": "Fuzz",
-            "link": "/handl/reference/lib-test/lib-test-fuzz"
-          },
-          {
-            "text": "Property",
-            "link": "/handl/reference/lib-test/lib-test-property"
-          },
-          {
-            "text": "Snapshot",
-            "link": "/handl/reference/lib-test/lib-test-snapshot"
-          },
           {
             "text": "Test",
             "link": "/handl/reference/lib-test/lib-test-test"
@@ -1597,10 +2022,6 @@ export default [
         "items": [
           {
             "text": "Url Rfc",
-            "link": "/handl/reference/lib-url-rfc/lib-url-rfc-url_rfc"
-          },
-          {
-            "text": "Url Rfc",
             "link": "/handl/reference/lib-url-rfc/lib-url-rfc-url-rfc"
           },
           {
@@ -1620,10 +2041,6 @@ export default [
         "collapsed": false,
         "link": "/handl/reference/lib-url-whatwg/lib-url-whatwg",
         "items": [
-          {
-            "text": "Url Whatwg",
-            "link": "/handl/reference/lib-url-whatwg/lib-url-whatwg-url_whatwg"
-          },
           {
             "text": "Url Whatwg",
             "link": "/handl/reference/lib-url-whatwg/lib-url-whatwg-url-whatwg"
@@ -1646,12 +2063,8 @@ export default [
         "link": "/handl/reference/lib-utils/lib-utils",
         "items": [
           {
-            "text": "Math",
-            "link": "/handl/reference/lib-utils/lib-utils-math"
-          },
-          {
-            "text": "Str",
-            "link": "/handl/reference/lib-utils/lib-utils-str"
+            "text": "Bool",
+            "link": "/handl/reference/lib-utils/lib-utils-bool"
           }
         ]
       }
@@ -1669,6 +2082,40 @@ export default [
           {
             "text": "Uuid",
             "link": "/handl/reference/lib-uuid/lib-uuid-uuid"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-uuid-c",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Uuid C",
+        "collapsed": false,
+        "link": "/handl/reference/lib-uuid-c/lib-uuid-c",
+        "items": [
+          {
+            "text": "Uuid C",
+            "link": "/handl/reference/lib-uuid-c/lib-uuid-c-uuid-c"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-uuid-stub",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Uuid Stub",
+        "collapsed": false,
+        "link": "/handl/reference/lib-uuid-stub/lib-uuid-stub",
+        "items": [
+          {
+            "text": "Uuid Stub",
+            "link": "/handl/reference/lib-uuid-stub/lib-uuid-stub-uuid-stub"
           }
         ]
       }
@@ -1754,6 +2201,23 @@ export default [
           {
             "text": "Http",
             "link": "/handl/reference/lib-ws-whatwg-c/lib-ws-whatwg-c-http"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "lib-ws-whatwg-wasm",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Ws Whatwg Wasm",
+        "collapsed": false,
+        "link": "/handl/reference/lib-ws-whatwg-wasm/lib-ws-whatwg-wasm",
+        "items": [
+          {
+            "text": "Ws Whatwg Wasm",
+            "link": "/handl/reference/lib-ws-whatwg-wasm/lib-ws-whatwg-wasm-ws-whatwg-wasm"
           }
         ]
       }

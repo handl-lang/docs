@@ -1,19 +1,29 @@
 reference:
-- title: Tensor
-  slug: host-tensor
-  description: host-side dense n-d tensor functions (f64, row-major).
-  include:
-  - package: tensor
 - title: Prim
   slug: lib-prim
   description: the minimal atom layer for handl's arrow-based stdlib.
   include:
   - package: prim
+- title: Archive
+  slug: lib-archive
+  description: archive format abstractions for the handl runtime.
+  include:
+  - package: archive
+- title: Arrow Iter
+  slug: lib-arrow-iter
+  description: derived iteration patterns over Loop + Choice (ADR-0052).
+  include:
+  - package: arrow-iter
 - title: Base64
   slug: lib-base64
   description: "`base64.decode` \u2014 pure-Handl base64 decoding (RFC 4648)."
   include:
   - package: base64
+- title: Bytes
+  slug: lib-bytes
+  description: byte-buffer primitives for the `Bytes` scalar type.
+  include:
+  - package: bytes
 - title: Char
   slug: lib-char
   description: Axioms and laws for the character library.
@@ -29,6 +39,16 @@ reference:
   description: child-process spawn contract (port package).
   include:
   - package: cli
+- title: Cli Router
+  slug: lib-cli-router
+  description: cli-router -- CLI ergonomics layer over `lib-route` + `lib-mri`
+  include:
+  - package: cli-router
+- title: Cmp
+  slug: lib-cmp
+  description: test whether two values are deeply equal.
+  include:
+  - package: cmp
 - title: Collections
   slug: lib-collections
   description: Private reflection helpers shared by the `collections/array` modules.
@@ -80,6 +100,11 @@ reference:
     digest.
   include:
   - package: crypto
+- title: Datetime
+  slug: lib-datetime
+  description: Internal helpers for the `datetime` pure-handl module.
+  include:
+  - package: datetime
 - title: Dedent
   slug: lib-dedent
   description: Dedent multi-line text by removing a shared leading whitespace prefix.
@@ -90,6 +115,11 @@ reference:
   description: generic encoding to/from string forms for the handl runtime.
   include:
   - package: encoding
+- title: Error
+  slug: lib-error
+  description: the error-raising primitive contract (ADR-0092 gap (a)).
+  include:
+  - package: error
 - title: Event
   slug: lib-event
   description: user-space event emission and listener registration algebra.
@@ -115,26 +145,46 @@ reference:
   description: Objects and arrows for foreign function calls.
   include:
   - package: ffi
-- title: Grade
-  slug: lib-grade
-  description: the `Grade` kind for effect-graded arrows.
+- title: Hello
+  slug: lib-hello
+  description: the canonical handl greeting.
   include:
-  - package: grade
+  - package: hello
 - title: Hex
   slug: lib-hex
   description: "`hex.decode` \u2014 pure-Handl hex decoding."
   include:
   - package: hex
+- title: Http Middleware
+  slug: lib-http-middleware
+  description: http-middleware -- onion-style request pipeline for handl HTTP servers.
+  include:
+  - package: http-middleware
+- title: Http Openapi
+  slug: lib-http-openapi
+  description: http-openapi -- pure-handl OpenAPI 3.0.x spec generator over
+  include:
+  - package: http-openapi
+- title: Http Ratelimit
+  slug: lib-http-ratelimit
+  description: http-ratelimit -- rate limiting middleware for handl HTTP servers.
+  include:
+  - package: http-ratelimit
 - title: Http Rfc
   slug: lib-http-rfc
   description: HTTP/1.1 wire codec in pure Handl.
   include:
   - package: http-rfc
-- title: Http Route
-  slug: lib-http-route
-  description: http-route -- pure routing layer between `serve` (lib-serve /
+- title: Http Router
+  slug: lib-http-router
+  description: http-router -- pure routing layer between `serve` (lib-serve /
   include:
-  - package: http-route
+  - package: http-router
+- title: Http Static
+  slug: lib-http-static
+  description: http-static -- static file serving for handl HTTP servers.
+  include:
+  - package: http-static
 - title: Intl
   slug: lib-intl
   description: Internationalization contract for the handl runtime.
@@ -165,16 +215,33 @@ reference:
   description: json-c -- the C backend for the `json` codec contract.
   include:
   - package: json-c
+- title: Json Handl
+  slug: lib-json-handl
+  description: "json.hnl \u2014 a JSON parser + serializer written in handl itself\
+    \ on the"
+  include:
+  - package: json-handl
 - title: Json Js
   slug: lib-json-js
   description: json-js -- JavaScript-backed implementation of the `json` codec contract.
   include:
   - package: json-js
+- title: Kv
+  slug: lib-kv
+  description: key-value store abstraction for the handl runtime.
+  include:
+  - package: kv
 - title: Kv Hashmap
   slug: lib-kv-hashmap
   description: in-memory HashMap-backed KeyValueStore implementation.
   include:
   - package: kv_hashmap
+- title: Kv Map
+  slug: lib-kv-map
+  description: "kv_map \u2014 a pure functional key-value map. The store is a Handl\
+    \ record"
+  include:
+  - package: kv-map
 - title: Log
   slug: lib-log
   description: runtime-agnostic leveled logging contract.
@@ -215,16 +282,41 @@ reference:
   description: spies, stubs and mock records for the handl test ecosystem.
   include:
   - package: mock
+- title: Mood
+  slug: lib-mood
+  description: mood (mode-of-data) operations for the handl runtime.
+  include:
+  - package: mood
 - title: Mri
   slug: lib-mri
   description: a minimal argv parser implementing the `mri` (npm) semantics
   include:
   - package: mri
+- title: Msg Router
+  slug: lib-msg-router
+  description: msg-router -- pure-handl message/event-envelope dispatcher over
+  include:
+  - package: msg-router
 - title: Noise
   slug: lib-noise
   description: Deterministic lattice-noise contract.
   include:
   - package: noise
+- title: Noise Handl
+  slug: lib-noise-handl
+  description: Pure-handl deterministic lattice-noise backend.
+  include:
+  - package: noise-handl
+- title: Noise Stub
+  slug: lib-noise-stub
+  description: Deterministic, pure-Handl backend for `noise`.
+  include:
+  - package: noise-stub
+- title: Obj
+  slug: lib-obj
+  description: 'record introspection primitives (gap #3).'
+  include:
+  - package: obj
 - title: Option
   slug: lib-option
   description: Option type and constructors.
@@ -276,6 +368,11 @@ reference:
   description: Deterministic, no-effect environment stubs for tests and benchmarks.
   include:
   - package: posix-stub
+- title: Pred
+  slug: lib-pred
+  description: the pure-handl predicate/filter combinator library.
+  include:
+  - package: pred
 - title: Query
   slug: lib-query
   description: user-space query registration and invocation algebra.
@@ -291,16 +388,41 @@ reference:
   description: Low-level cryptographically secure entropy from libsodium.
   include:
   - package: rand-c
+- title: Rand Js
+  slug: lib-rand-js
+  description: The JavaScript `Math.random` backend for random values.
+  include:
+  - package: rand-js
+- title: Rand Stub
+  slug: lib-rand-stub
+  description: Deterministic, pure-Handl backend for random values.
+  include:
+  - package: rand-stub
 - title: Result
   slug: lib-result
   description: Result type and constructors.
   include:
   - package: result
+- title: Route
+  slug: lib-route
+  description: transport-agnostic routing + middleware-pipeline library
+  include:
+  - package: route
 - title: Serialize
   slug: lib-serialize
   description: generic serialization to/from strings for the handl runtime.
   include:
   - package: serialize
+- title: Serialize Toml C
+  slug: lib-serialize-toml-c
+  description: serialize a value into a TOML string.
+  include:
+  - package: serialize-toml-c
+- title: Serialize Yaml C
+  slug: lib-serialize-yaml-c
+  description: serialize a value into a YAML string.
+  include:
+  - package: serialize-yaml-c
 - title: Serve
   slug: lib-serve
   description: run an HTTP server around a fetch-shaped handler arrow.
@@ -368,6 +490,11 @@ reference:
   description: "codec.hnl \u2014 the tensor wire representation and the boundary ops."
   include:
   - package: tensor
+- title: Tensor Native
+  slug: lib-tensor-native
+  description: host-side dense n-d tensor functions (f64, row-major).
+  include:
+  - package: tensor-native
 - title: Test
   slug: lib-test
   description: Pure-handl assertion helpers (ADR-0092).
@@ -429,6 +556,16 @@ reference:
   description: Universally unique identifier generation contract.
   include:
   - package: uuid
+- title: Uuid C
+  slug: lib-uuid-c
+  description: The rand-c backed v4 UUID generator.
+  include:
+  - package: uuid-c
+- title: Uuid Stub
+  slug: lib-uuid-stub
+  description: Deterministic, pure-Handl backend for `uuid`.
+  include:
+  - package: uuid-stub
 - title: Ws
   slug: lib-ws
   description: WebSocket client contract (RFC 6455).
@@ -454,3 +591,8 @@ reference:
   description: ws-whatwg-c/http -- pure HTTP/1.1 upgrade-handshake helpers
   include:
   - package: ws-whatwg-c
+- title: Ws Whatwg Wasm
+  slug: lib-ws-whatwg-wasm
+  description: WASM WHATWG-style WebSocket client (browser WebSocket backend).
+  include:
+  - package: ws-whatwg-wasm
